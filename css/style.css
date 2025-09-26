@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+th, td{
+    padding: 10px;
+    border: 1px rgb(204, 204, 204) solid;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+.comp{
+    background-color: rgb(216, 216, 216);
+    color: rgb(0, 0, 0);
+}
+
+.emp{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+}
+
+.avan{
+    background-color: rgb(189, 0, 0);
+    color: aliceblue;
+}
+
+.star{
+    background-color: rgb(85, 255, 0);
+    color: aliceblue;
+}
+
+td:nth-child(3){
+    background-color: rgb(216, 216, 216);
+    color: rgb(0, 0, 0);
+}
+.td-cinza{
+    background-color: white;
+    color: blueviolet;
+}
+
+.cinza{
+    background-color: white;
+    color: blueviolet;
+    font-size: 1rem;
+    block-size: 30px;
+}
+
+.td-vermelho{
+    padding-block:8px;
+    padding-inline: 15px;
+}
+.vermelho{
+    background-color: rgb(165, 0, 0);
+    color: white;
+    font-size: 1rem;
+    block-size: 30px;
+}
+
+.td-branco{
+    padding-block:8px;
+    padding-inline: 15px;
+}
+
+.branco{
+    background-color: white;
+    color: blueviolet;
+    font-size: 1rem;
+    block-size: 30px;
+}
